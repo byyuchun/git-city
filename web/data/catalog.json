@@ -1,0 +1,35 @@
+{
+  "format": "git-city-catalog",
+  "version": 1,
+  "default": "requests",
+  "demos": [
+    {
+      "id": "requests",
+      "file": "requests.json",
+      "repository": "psf/requests",
+      "description": "The elegant Python HTTP library.",
+      "url": "https://github.com/psf/requests"
+    },
+    {
+      "id": "gitignore",
+      "file": "gitignore.json",
+      "repository": "github/gitignore",
+      "description": "Templates for the files Git should ignore.",
+      "url": "https://github.com/github/gitignore"
+    },
+    {
+      "id": "awesome",
+      "file": "awesome.json",
+      "repository": "sindresorhus/awesome",
+      "description": "A curated map of the open web.",
+      "url": "https://github.com/sindresorhus/awesome"
+    },
+    {
+      "id": "sample",
+      "file": "demo.json",
+      "repository": "git-city / sample skyline",
+      "description": "A small illustrative history.",
+      "url": "https://github.com/byyuchun/git-city"
+    }
+  ]
+}

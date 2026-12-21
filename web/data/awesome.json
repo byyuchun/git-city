@@ -1,0 +1,431 @@
+{
+  "format": "git-city",
+  "version": 1,
+  "repository": {
+    "name": "sindresorhus/awesome"
+  },
+  "generatedAt": "2026-12-21T05:45:27.172186Z",
+  "commits": [
+    {
+      "sha": "3ae7bc143825b4e4fc96bf74f4468817462d0b29",
+      "short": "3ae7bc1",
+      "author": {
+        "id": "295dee0d3dbb",
+        "name": "Sindre Sorhus"
+      },
+      "timestamp": "2026-03-04T16:56:28Z",
+      "message": "Update pull_request_template.md",
+      "reset": true,
+      "changes": [
+        {
+          "path": ".editorconfig",
+          "lines": 8,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": ".gitattributes",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/main.yml",
+          "lines": 14,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/repo_linter.sh",
+          "lines": 22,
+          "language": "Shell",
+          "binary": false
+        },
+        {
+          "path": "awesome.md",
+          "lines": 85,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": "code-of-conduct.md",
+          "lines": 74,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": "contributing.md",
+          "lines": 30,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": "create-list.md",
+          "lines": 9,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": "license",
+          "lines": 40,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "media/badge-flat.svg",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "media/badge-flat2.svg",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "media/badge.ai",
+          "lines": 0,
+          "language": "Other",
+          "binary": true
+        },
+        {
+          "path": "media/badge.svg",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "media/logo.ai",
+          "lines": 0,
+          "language": "Other",
+          "binary": true
+        },
+        {
+          "path": "media/logo.png",
+          "lines": 0,
+          "language": "Other",
+          "binary": true
+        },
+        {
+          "path": "media/logo.svg",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "media/mentioned-badge-flat.svg",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "media/mentioned-badge.sketch",
+          "lines": 0,
+          "language": "Other",
+          "binary": true
+        },
+        {
+          "path": "media/mentioned-badge.svg",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "media/readme.md",
+          "lines": 9,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": "media/social-preview.png",
+          "lines": 0,
+          "language": "Other",
+          "binary": true
+        },
+        {
+          "path": "pull_request_template.md",
+          "lines": 103,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": "readme.md",
+          "lines": 916,
+          "language": "Markdown",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "c86551ff54e5e432ceec9212b5b97bbe93f72998",
+      "short": "c86551f",
+      "author": {
+        "id": "295dee0d3dbb",
+        "name": "Sindre Sorhus"
+      },
+      "timestamp": "2026-02-03T15:55:03Z",
+      "message": "Improve some descriptions",
+      "changes": [
+        {
+          "path": "readme.md",
+          "lines": 916,
+          "language": "Markdown",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "3ac17312f3c2d68c211b5c9d1e1f92efebc5e3c3",
+      "short": "3ac1731",
+      "author": {
+        "id": "295dee0d3dbb",
+        "name": "Sindre Sorhus"
+      },
+      "timestamp": "2026-03-09T07:59:53Z",
+      "message": "Update guidelines",
+      "changes": [
+        {
+          "path": "pull_request_template.md",
+          "lines": 105,
+          "language": "Markdown",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "2f3c2725bff8bfa53e2d00fe55dd3d9564e13aef",
+      "short": "2f3c272",
+      "author": {
+        "id": "3ffb1be9dffd",
+        "name": "Jannis"
+      },
+      "timestamp": "2026-04-01T08:25:16Z",
+      "message": "Update link for `Transit` (#3818)",
+      "changes": [
+        {
+          "path": "readme.md",
+          "lines": 916,
+          "language": "Markdown",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "893fc57bdc6c37b0ff6f90c7aa3cdb4eca348543",
+      "short": "893fc57",
+      "author": {
+        "id": "295dee0d3dbb",
+        "name": "Sindre Sorhus"
+      },
+      "timestamp": "2026-04-02T16:29:56Z",
+      "message": "Meta tweaks",
+      "changes": [
+        {
+          "path": "readme.md",
+          "lines": 928,
+          "language": "Markdown",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "4059268a1080c929ae858d530f4d2caeefcefa0a",
+      "short": "4059268",
+      "author": {
+        "id": "609d1ee796ea",
+        "name": "Lai Jia Yang"
+      },
+      "timestamp": "2026-04-19T17:04:38Z",
+      "message": "Fix error handling in repo linter (#4104)",
+      "changes": [
+        {
+          "path": ".github/workflows/repo_linter.sh",
+          "lines": 23,
+          "language": "Shell",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "f5d5b00480ce3201bef6248f673d2ec734d73732",
+      "short": "f5d5b00",
+      "author": {
+        "id": "295dee0d3dbb",
+        "name": "Sindre Sorhus"
+      },
+      "timestamp": "2026-05-03T08:18:28Z",
+      "message": "Meta tweaks",
+      "changes": [
+        {
+          "path": "readme.md",
+          "lines": 901,
+          "language": "Markdown",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "eafdbf2323f44c0b934c3d74b8bac0db624a3b41",
+      "short": "eafdbf2",
+      "author": {
+        "id": "815e6b9545df",
+        "name": "Andrew Barnes"
+      },
+      "timestamp": "2026-05-05T14:47:44Z",
+      "message": "Update GitHub topics docs link (#4146)",
+      "changes": [
+        {
+          "path": "pull_request_template.md",
+          "lines": 105,
+          "language": "Markdown",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "24da1c60ba400087006af9ff02accdb4a53472b6",
+      "short": "24da1c6",
+      "author": {
+        "id": "5c940ddce8e4",
+        "name": "Tianyu Hu"
+      },
+      "timestamp": "2026-06-02T12:50:12Z",
+      "message": "Update link (#4229)",
+      "changes": [
+        {
+          "path": "readme.md",
+          "lines": 901,
+          "language": "Markdown",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "ad02f86dc41610f707d75c94800c1cc1073b2c7f",
+      "short": "ad02f86",
+      "author": {
+        "id": "295dee0d3dbb",
+        "name": "Sindre Sorhus"
+      },
+      "timestamp": "2026-06-23T21:15:39Z",
+      "message": "Add RSS link",
+      "changes": [
+        {
+          "path": "readme.md",
+          "lines": 902,
+          "language": "Markdown",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "e8a4efeb130ccfe1db8bff91d042dc13f09497b9",
+      "short": "e8a4efe",
+      "author": {
+        "id": "ddde5b2dfce5",
+        "name": "Subba Reddy Palagiri"
+      },
+      "timestamp": "2026-06-24T10:58:27Z",
+      "message": "Fix: Prevent repo linter from crashing on deletion-only PRs (#4283)",
+      "changes": [
+        {
+          "path": ".github/workflows/repo_linter.sh",
+          "lines": 23,
+          "language": "Shell",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "375060916969103e8e4889fbfbf6088929d0dffd",
+      "short": "3750609",
+      "author": {
+        "id": "ddde5b2dfce5",
+        "name": "Subba Reddy Palagiri"
+      },
+      "timestamp": "2026-06-25T12:00:39Z",
+      "message": "Remove 17 archived awesome lists (#4278)",
+      "changes": [
+        {
+          "path": "readme.md",
+          "lines": 886,
+          "language": "Markdown",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "7cb5c8371c0fe73e5444a42d5542f6280c38b1a6",
+      "short": "7cb5c83",
+      "author": {
+        "id": "ca944e0dce73",
+        "name": "Darshak Parikh"
+      },
+      "timestamp": "2026-06-30T18:21:16Z",
+      "message": "Remove Yeoman generator suggestion (#4299)",
+      "changes": [
+        {
+          "path": "create-list.md",
+          "lines": 8,
+          "language": "Markdown",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "d2c9dbbbf85207cdf629a6e66a4f2186a7b4fbd3",
+      "short": "d2c9dbb",
+      "author": {
+        "id": "da1d6e1d9c64",
+        "name": "morning-verlu"
+      },
+      "timestamp": "2026-08-18T13:28:49Z",
+      "message": "Remove 8 archived awesome lists (#4390)",
+      "changes": [
+        {
+          "path": "readme.md",
+          "lines": 878,
+          "language": "Markdown",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "d35bcd9c5c83f2652b0d2b5f91a320009c8f29a3",
+      "short": "d35bcd9",
+      "author": {
+        "id": "9b410b6f0e8f",
+        "name": "Akash Gowda n c"
+      },
+      "timestamp": "2026-08-21T12:39:13Z",
+      "message": "Fix invalid space character (#4393)",
+      "changes": [
+        {
+          "path": "readme.md",
+          "lines": 878,
+          "language": "Markdown",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "bc98e517ddca672f55f9857d714fc3ea3c3540b2",
+      "short": "bc98e51",
+      "author": {
+        "id": "295dee0d3dbb",
+        "name": "Sindre Sorhus"
+      },
+      "timestamp": "2026-09-02T02:10:42Z",
+      "message": "Meta tweaks",
+      "changes": [
+        {
+          "path": "readme.md",
+          "lines": 866,
+          "language": "Markdown",
+          "binary": false
+        }
+      ]
+    }
+  ]
+}

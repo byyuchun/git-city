@@ -1,0 +1,2243 @@
+{
+  "format": "git-city",
+  "version": 1,
+  "repository": {
+    "name": "github/gitignore"
+  },
+  "generatedAt": "2026-12-21T05:45:27.209329Z",
+  "commits": [
+    {
+      "sha": "d39ca30223bb964c96aba805b3f7c26398c00b8c",
+      "short": "d39ca30",
+      "author": {
+        "id": "04f7eba184eb",
+        "name": "Devin Dooley"
+      },
+      "timestamp": "2026-11-13T23:35:50Z",
+      "message": "Merge pull request #4942 from mangeshraut712/libogc-dedupe-rules",
+      "reset": true,
+      "changes": [
+        {
+          "path": ".github/CODEOWNERS",
+          "lines": 7,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": ".github/PULL_REQUEST_TEMPLATE.md",
+          "lines": 32,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/stale.yml",
+          "lines": 32,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": "Actionscript.gitignore",
+          "lines": 18,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Ada.gitignore",
+          "lines": 5,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "AdventureGameStudio.gitignore",
+          "lines": 31,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Agda.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Android.gitignore",
+          "lines": 35,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Angular.gitignore",
+          "lines": 26,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "AppEngine.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "AppceleratorTitanium.gitignore",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "ArchLinuxPackages.gitignore",
+          "lines": 14,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Autotools.gitignore",
+          "lines": 54,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Ballerina.gitignore",
+          "lines": 11,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "C++.gitignore",
+          "lines": 68,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "C.gitignore",
+          "lines": 55,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "CFWheels.gitignore",
+          "lines": 12,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "CMake.gitignore",
+          "lines": 19,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "lines": 49,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": "CUDA.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "CakePHP.gitignore",
+          "lines": 25,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "ChefCookbook.gitignore",
+          "lines": 9,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Clojure.gitignore",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "CodeIgniter.gitignore",
+          "lines": 18,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "CommonLisp.gitignore",
+          "lines": 17,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Composer.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Concrete5.gitignore",
+          "lines": 21,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Coq.gitignore",
+          "lines": 45,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "CraftCMS.gitignore",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "D.gitignore",
+          "lines": 24,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "DM.gitignore",
+          "lines": 5,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Dart.gitignore",
+          "lines": 29,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Delphi.gitignore",
+          "lines": 79,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Deno.gitignore",
+          "lines": 11,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Dotnet.gitignore",
+          "lines": 57,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Drupal.gitignore",
+          "lines": 65,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "EPiServer.gitignore",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Eagle.gitignore",
+          "lines": 51,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Elisp.gitignore",
+          "lines": 17,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Elixir.gitignore",
+          "lines": 32,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Elm.gitignore",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Erlang.gitignore",
+          "lines": 17,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "ExpressionEngine.gitignore",
+          "lines": 19,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "ExtJs.gitignore",
+          "lines": 14,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Fancy.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Finale.gitignore",
+          "lines": 13,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Firebase.gitignore",
+          "lines": 28,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "FlaxEngine.gitignore",
+          "lines": 45,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Flutter.gitignore",
+          "lines": 123,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "ForceDotCom.gitignore",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Fortran.gitignore",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "FuelPHP.gitignore",
+          "lines": 21,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "GWT.gitignore",
+          "lines": 25,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Gcov.gitignore",
+          "lines": 5,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "GitBook.gitignore",
+          "lines": 16,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "GitHubPages.gitignore",
+          "lines": 18,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Gleam.gitignore",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/AL.gitignore",
+          "lines": 11,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Agents.gitignore",
+          "lines": 80,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Anjuta.gitignore",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Ansible.gitignore",
+          "lines": 5,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Archives.gitignore",
+          "lines": 34,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Backup.gitignore",
+          "lines": 17,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Bazaar.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/BricxCC.gitignore",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/CVS.gitignore",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Calabash.gitignore",
+          "lines": 10,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Cloud9.gitignore",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/CodeKit.gitignore",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Cursor.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/DartEditor.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Diff.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Dreamweaver.gitignore",
+          "lines": 7,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Dropbox.gitignore",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Eclipse.gitignore",
+          "lines": 60,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/EiffelStudio.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Emacs.gitignore",
+          "lines": 51,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Ensime.gitignore",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Espresso.gitignore",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/FlexBuilder.gitignore",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/GPG.gitignore",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Images.gitignore",
+          "lines": 63,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/JDeveloper.gitignore",
+          "lines": 13,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/JEnv.gitignore",
+          "lines": 5,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/JetBrains.gitignore",
+          "lines": 90,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/KDevelop4.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Kate.gitignore",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Lazarus.gitignore",
+          "lines": 30,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Lefthook.gitignore",
+          "lines": 16,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/LibreOffice.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Linux.gitignore",
+          "lines": 16,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/LyX.gitignore",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/MATLAB.gitignore",
+          "lines": 34,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Mercurial.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Metals.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/MicrosoftOffice.gitignore",
+          "lines": 20,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Momentics.gitignore",
+          "lines": 8,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/MonoDevelop.gitignore",
+          "lines": 8,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/NetBeans.gitignore",
+          "lines": 8,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Ninja.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/NotepadPP.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Octave.gitignore",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/OhMyOpenAgent.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Otto.gitignore",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/PSoCCreator.gitignore",
+          "lines": 18,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Patch.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/PlatformIO.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/PuTTY.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/README.md",
+          "lines": 10,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": "Global/Redcar.gitignore",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Redis.gitignore",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/SBT.gitignore",
+          "lines": 13,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/STM32CubeIDE.gitignore",
+          "lines": 51,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/SVN.gitignore",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/SlickEdit.gitignore",
+          "lines": 11,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Stata.gitignore",
+          "lines": 25,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/SublimeText.gitignore",
+          "lines": 31,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Syncthing.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/SynopsysVCS.gitignore",
+          "lines": 36,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Tags.gitignore",
+          "lines": 16,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/TextMate.gitignore",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/TortoiseGit.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Vagrant.gitignore",
+          "lines": 5,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Vim.gitignore",
+          "lines": 20,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/VirtualEnv.gitignore",
+          "lines": 20,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Virtuoso.gitignore",
+          "lines": 17,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/VisualStudioCode.gitignore",
+          "lines": 11,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/WebMethods.gitignore",
+          "lines": 14,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Windows.gitignore",
+          "lines": 24,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Xcode.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/XilinxISE.gitignore",
+          "lines": 67,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/Zed.gitignore",
+          "lines": 10,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/macOS.gitignore",
+          "lines": 59,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Global/mise.gitignore",
+          "lines": 17,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Go.gitignore",
+          "lines": 34,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Godot.gitignore",
+          "lines": 25,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Gradle.gitignore",
+          "lines": 21,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Grails.gitignore",
+          "lines": 33,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "HIP.gitignore",
+          "lines": 85,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Haskell.gitignore",
+          "lines": 23,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Haxe.gitignore",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "IAR.gitignore",
+          "lines": 47,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "IGORPro.gitignore",
+          "lines": 5,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Idris.gitignore",
+          "lines": 7,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "JBoss.gitignore",
+          "lines": 19,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "JENKINS_HOME.gitignore",
+          "lines": 50,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Java.gitignore",
+          "lines": 24,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Jekyll.gitignore",
+          "lines": 7,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Joomla.gitignore",
+          "lines": 705,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Julia.gitignore",
+          "lines": 32,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Katalon.gitignore",
+          "lines": 39,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "KiCad.gitignore",
+          "lines": 43,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Kohana.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Kotlin.gitignore",
+          "lines": 27,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "LICENSE",
+          "lines": 116,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "LabVIEW.gitignore",
+          "lines": 19,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "LangChain.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Laravel.gitignore",
+          "lines": 31,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Lasal.gitignore",
+          "lines": 47,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Lean.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Leiningen.gitignore",
+          "lines": 14,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "LemonStand.gitignore",
+          "lines": 21,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Lilypond.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Lithium.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Lua.gitignore",
+          "lines": 40,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Luau.gitignore",
+          "lines": 14,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Magento.gitignore",
+          "lines": 44,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Maven.gitignore",
+          "lines": 17,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Mercury.gitignore",
+          "lines": 13,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "MetaProgrammingSystem.gitignore",
+          "lines": 16,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "ModelSim.gitignore",
+          "lines": 23,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Modelica.gitignore",
+          "lines": 42,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "MoonBit.gitignore",
+          "lines": 53,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Nanoc.gitignore",
+          "lines": 10,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Nestjs.gitignore",
+          "lines": 24,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Nextjs.gitignore",
+          "lines": 48,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Nim.gitignore",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Nix.gitignore",
+          "lines": 9,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Node.gitignore",
+          "lines": 157,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "OCaml.gitignore",
+          "lines": 36,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Objective-C.gitignore",
+          "lines": 44,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Opa.gitignore",
+          "lines": 13,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "OpenCart.gitignore",
+          "lines": 20,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "OracleForms.gitignore",
+          "lines": 8,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Packer.gitignore",
+          "lines": 16,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Perl.gitignore",
+          "lines": 41,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Phalcon.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "PlayFramework.gitignore",
+          "lines": 16,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Plone.gitignore",
+          "lines": 18,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Prestashop.gitignore",
+          "lines": 171,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Processing.gitignore",
+          "lines": 10,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "PureScript.gitignore",
+          "lines": 9,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Python.gitignore",
+          "lines": 223,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Qooxdoo.gitignore",
+          "lines": 5,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Qt.gitignore",
+          "lines": 56,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "R.gitignore",
+          "lines": 55,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "README.md",
+          "lines": 133,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": "ROS.gitignore",
+          "lines": 51,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Racket.gitignore",
+          "lines": 7,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Rails.gitignore",
+          "lines": 69,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Raku.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "ReScript.gitignore",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "RhodesRhomobile.gitignore",
+          "lines": 9,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Ruby.gitignore",
+          "lines": 56,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Rust.gitignore",
+          "lines": 24,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Rux.gitignore",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "SCons.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "SSDT-sqlproj.gitignore",
+          "lines": 30,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Salesforce.gitignore",
+          "lines": 39,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Sass.gitignore",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Scala.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Scheme.gitignore",
+          "lines": 7,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Scrivener.gitignore",
+          "lines": 8,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Sdcc.gitignore",
+          "lines": 8,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "SeamGen.gitignore",
+          "lines": 26,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "SketchUp.gitignore",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Smalltalk.gitignore",
+          "lines": 31,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "SolidWorks.gitignore",
+          "lines": 20,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Solidity-Remix.gitignore",
+          "lines": 15,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Stella.gitignore",
+          "lines": 12,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "SugarCRM.gitignore",
+          "lines": 27,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Swift.gitignore",
+          "lines": 62,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Symfony.gitignore",
+          "lines": 52,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "SymphonyCMS.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "TeX.gitignore",
+          "lines": 335,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Terraform.gitignore",
+          "lines": 44,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "TestComplete.gitignore",
+          "lines": 14,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Textpattern.gitignore",
+          "lines": 11,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "TouchDesigner.gitignore",
+          "lines": 22,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "TurboGears2.gitignore",
+          "lines": 20,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "TwinCAT3.gitignore",
+          "lines": 58,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Typo3.gitignore",
+          "lines": 23,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Unity.gitignore",
+          "lines": 138,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "UnrealEngine.gitignore",
+          "lines": 76,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "VBA.gitignore",
+          "lines": 39,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "VVVV.gitignore",
+          "lines": 5,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "VisualStudio.gitignore",
+          "lines": 426,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Waf.gitignore",
+          "lines": 9,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "WordPress.gitignore",
+          "lines": 48,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Xojo.gitignore",
+          "lines": 10,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Yeoman.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Yii.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "ZendFramework.gitignore",
+          "lines": 24,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Zephir.gitignore",
+          "lines": 26,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Zig.gitignore",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "bun.gitignore",
+          "lines": 113,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/AWS/CDK.gitignore",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/AWS/SAM.gitignore",
+          "lines": 5,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Alteryx.gitignore",
+          "lines": 44,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/AltiumDesigner.gitignore",
+          "lines": 20,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/AutoIt.gitignore",
+          "lines": 8,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/AutomationStudio.gitignore",
+          "lines": 31,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/B4X.gitignore",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Bazel.gitignore",
+          "lines": 13,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Beef.gitignore",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/BoxLang/ColdBox.gitignore",
+          "lines": 25,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/CFML/ColdBox.gitignore",
+          "lines": 24,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/DotNet/InforCMS.gitignore",
+          "lines": 15,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/DotNet/Kentico.gitignore",
+          "lines": 64,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/DotNet/Umbraco.gitignore",
+          "lines": 55,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/DotNet/core.gitignore",
+          "lines": 37,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Dotter.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Elixir/Phoenix.gitignore",
+          "lines": 22,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Exercism.gitignore",
+          "lines": 5,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/FreeCAD.gitignore",
+          "lines": 5,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/GNOME/GNOMEShellExtension.gitignore",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Golang/Go.AllowList.gitignore",
+          "lines": 23,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Golang/Hugo.gitignore",
+          "lines": 13,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Gretl.gitignore",
+          "lines": 8,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/HOL.gitignore",
+          "lines": 11,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Hexo.gitignore",
+          "lines": 14,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Java/JBoss4.gitignore",
+          "lines": 19,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Java/JBoss6.gitignore",
+          "lines": 32,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/JavaScript/Cordova.gitignore",
+          "lines": 10,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/JavaScript/Expo.gitignore",
+          "lines": 39,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/JavaScript/Hardhat.gitignore",
+          "lines": 20,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/JavaScript/Meteor.gitignore",
+          "lines": 12,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/JavaScript/NWjs.gitignore",
+          "lines": 29,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/JavaScript/Vue.gitignore",
+          "lines": 9,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/LensStudio.gitignore",
+          "lines": 16,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Linux/Flatpak.gitignore",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Linux/Snap.gitignore",
+          "lines": 14,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Logtalk.gitignore",
+          "lines": 19,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/MetaTrader5.gitignore",
+          "lines": 77,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Move.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/NasaSpecsIntact.gitignore",
+          "lines": 40,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Obsidian/NotesAndCoreConfiguration.gitignore",
+          "lines": 16,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Obsidian/NotesAndExtendedConfiguration.gitignore",
+          "lines": 36,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Obsidian/NotesOnly.gitignore",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/OpenSSL.gitignore",
+          "lines": 34,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/OpenTofu.gitignore",
+          "lines": 42,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/PHP/Bitrix.gitignore",
+          "lines": 23,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/PHP/CodeSniffer.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/PHP/Drupal7.gitignore",
+          "lines": 43,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/PHP/Jigsaw.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/PHP/Magento1.gitignore",
+          "lines": 44,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/PHP/Magento2.gitignore",
+          "lines": 54,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/PHP/Pimcore.gitignore",
+          "lines": 53,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/PHP/ThinkPHP.gitignore",
+          "lines": 8,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Puppet.gitignore",
+          "lines": 16,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Python/JupyterNotebooks.gitignore",
+          "lines": 16,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Python/Nikola.gitignore",
+          "lines": 7,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Python/RenPy.gitignore",
+          "lines": 13,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/ROS2.gitignore",
+          "lines": 29,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Racket.gitignore",
+          "lines": 15,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Red.gitignore",
+          "lines": 16,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/SPFx.gitignore",
+          "lines": 33,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Splunk.gitignore",
+          "lines": 8,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Strapi.gitignore",
+          "lines": 127,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Tauri.gitignore",
+          "lines": 12,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Terragrunt.gitignore",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Toit.gitignore",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/UTAU.gitignore",
+          "lines": 51,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/UiPath.gitignore",
+          "lines": 11,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/V.gitignore",
+          "lines": 11,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/Xilinx.gitignore",
+          "lines": 105,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/embedded/AtmelStudio.gitignore",
+          "lines": 22,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/embedded/IAR_EWARM.gitignore",
+          "lines": 19,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/embedded/Microchip_MPLAB_X_IDE.gitignore",
+          "lines": 32,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/embedded/esp-idf.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/embedded/uVision.gitignore",
+          "lines": 45,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "community/libogc.gitignore",
+          "lines": 88,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "ecu.test.gitignore",
+          "lines": 66,
+          "language": "Other",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "b71db924d35085e481ad7c7ad8a7435b8d8b3016",
+      "short": "b71db92",
+      "author": {
+        "id": "04f7eba184eb",
+        "name": "Devin Dooley"
+      },
+      "timestamp": "2026-11-14T00:54:07Z",
+      "message": "Merge pull request #4943 from github/dooleydevin/add-gitignore-template-linter",
+      "changes": [
+        {
+          "path": ".github/workflows/gitignore-formatting.yml",
+          "lines": 62,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": "R.gitignore",
+          "lines": 55,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "TouchDesigner.gitignore",
+          "lines": 22,
+          "language": "Other",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "36e3c82ac1cb0e6368cbfe4fc050f97ee3350841",
+      "short": "36e3c82",
+      "author": {
+        "id": "04f7eba184eb",
+        "name": "Devin Dooley"
+      },
+      "timestamp": "2026-11-20T21:06:44Z",
+      "message": "Merge pull request #4945 from NotAFlightRisk/firebase-commit-firebase-json",
+      "changes": [
+        {
+          "path": "Firebase.gitignore",
+          "lines": 27,
+          "language": "Other",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "eeb775f7cbd229e8cd487ef06a1176dc239201d9",
+      "short": "eeb775f",
+      "author": {
+        "id": "04f7eba184eb",
+        "name": "Devin Dooley"
+      },
+      "timestamp": "2026-11-20T23:32:30Z",
+      "message": "Merge pull request #4946 from github/dooleydevin/stale-configuration",
+      "changes": [
+        {
+          "path": ".github/workflows/stale.yml",
+          "lines": 40,
+          "language": "YAML",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "a8d489fe2b9ddcc6e7da2d09ecf6c2bc84c4b559",
+      "short": "a8d489f",
+      "author": {
+        "id": "04f7eba184eb",
+        "name": "Devin Dooley"
+      },
+      "timestamp": "2026-11-24T17:53:58Z",
+      "message": "Merge pull request #4947 from Jiashuo-Hu/fix-django-sqlite-wal-ignore",
+      "changes": [
+        {
+          "path": "Python.gitignore",
+          "lines": 225,
+          "language": "Other",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "5e329a286aeb62cf9f7ffa6cf8721c4c3caae5b4",
+      "short": "5e329a2",
+      "author": {
+        "id": "04f7eba184eb",
+        "name": "Devin Dooley"
+      },
+      "timestamp": "2026-11-24T22:37:31Z",
+      "message": "Merge pull request #4948 from SSuva4/ignore-cpack-staging",
+      "changes": [
+        {
+          "path": "CMake.gitignore",
+          "lines": 20,
+          "language": "Other",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "36664334264d4f7f5fbd38dd1372a08aeb87db08",
+      "short": "3666433",
+      "author": {
+        "id": "04f7eba184eb",
+        "name": "Devin Dooley"
+      },
+      "timestamp": "2026-12-04T21:35:56Z",
+      "message": "Merge pull request #4955 from 6iu8a/fix/prestashop-cache-exceptions",
+      "changes": [
+        {
+          "path": "Prestashop.gitignore",
+          "lines": 175,
+          "language": "Other",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "fe629aa746a67d72ea3e0f7170a4f3e5cae95a5f",
+      "short": "fe629aa",
+      "author": {
+        "id": "b270b6895034",
+        "name": "Daniel Johnson"
+      },
+      "timestamp": "2026-12-04T21:40:29Z",
+      "message": "Merge pull request #4953 from SSuva4/linux-shared-trash",
+      "changes": [
+        {
+          "path": "Global/Linux.gitignore",
+          "lines": 17,
+          "language": "Other",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "a9a62acaf2f8f72e9efd797f4ae097f96be85db4",
+      "short": "a9a62ac",
+      "author": {
+        "id": "04f7eba184eb",
+        "name": "Devin Dooley"
+      },
+      "timestamp": "2026-12-04T21:41:59Z",
+      "message": "Merge pull request #4950 from JayPokale/dart-drop-packages",
+      "changes": [
+        {
+          "path": "Dart.gitignore",
+          "lines": 28,
+          "language": "Other",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "792c27d2f0fafe92b6f3ff2fd95f61a54a354989",
+      "short": "792c27d",
+      "author": {
+        "id": "b270b6895034",
+        "name": "Daniel Johnson"
+      },
+      "timestamp": "2026-12-04T21:44:22Z",
+      "message": "Merge pull request #4951 from SSuva4/kate-local-project-settings",
+      "changes": [
+        {
+          "path": "Global/Kate.gitignore",
+          "lines": 6,
+          "language": "Other",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "34e7fdd2349595fbbdfa2fb4958a1bd2fb0d9303",
+      "short": "34e7fdd",
+      "author": {
+        "id": "04f7eba184eb",
+        "name": "Devin Dooley"
+      },
+      "timestamp": "2026-12-04T21:49:54Z",
+      "message": "Merge pull request #4954 from SSuva4/syncthing-marker-directory",
+      "changes": [
+        {
+          "path": "Global/Syncthing.gitignore",
+          "lines": 9,
+          "language": "Other",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "daddfe224d8a370ccd1cf153fab31c28fab239e8",
+      "short": "daddfe2",
+      "author": {
+        "id": "04f7eba184eb",
+        "name": "Devin Dooley"
+      },
+      "timestamp": "2026-12-11T21:12:09Z",
+      "message": "Merge pull request #4961 from SSuva4/ocaml-menhir-report",
+      "changes": [
+        {
+          "path": "OCaml.gitignore",
+          "lines": 39,
+          "language": "Other",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "19517445a4cc0d56dcd3778d7e14aa01263d72e3",
+      "short": "1951744",
+      "author": {
+        "id": "b270b6895034",
+        "name": "Daniel Johnson"
+      },
+      "timestamp": "2026-12-11T21:13:20Z",
+      "message": "Merge pull request #4957 from NotAFlightRisk/rails-rspec-local",
+      "changes": [
+        {
+          "path": "Rails.gitignore",
+          "lines": 69,
+          "language": "Other",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "9c75eb945806546d359c1a7b4fa32f949f65da76",
+      "short": "9c75eb9",
+      "author": {
+        "id": "b270b6895034",
+        "name": "Daniel Johnson"
+      },
+      "timestamp": "2026-12-11T21:16:25Z",
+      "message": "Merge pull request #4959 from SSuva4/track-dkms-config",
+      "changes": [
+        {
+          "path": "C.gitignore",
+          "lines": 54,
+          "language": "Other",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "c60333ee22c38588326350a7aec36d21130e3f0f",
+      "short": "c60333e",
+      "author": {
+        "id": "04f7eba184eb",
+        "name": "Devin Dooley"
+      },
+      "timestamp": "2026-12-11T21:16:36Z",
+      "message": "Merge pull request #4804 from JitenRajpurohit/main",
+      "changes": [
+        {
+          "path": "community/Java/Spring.gitignore",
+          "lines": 59,
+          "language": "Other",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "2dd7806f98e9d52e8568c52afe126c0721f38dcf",
+      "short": "2dd7806",
+      "author": {
+        "id": "04f7eba184eb",
+        "name": "Devin Dooley"
+      },
+      "timestamp": "2026-12-11T21:20:32Z",
+      "message": "Merge pull request #4960 from SSuva4/haskell-profiled-objects",
+      "changes": [
+        {
+          "path": "Haskell.gitignore",
+          "lines": 27,
+          "language": "Other",
+          "binary": false
+        }
+      ]
+    }
+  ]
+}

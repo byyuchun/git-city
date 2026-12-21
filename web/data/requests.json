@@ -1,0 +1,1127 @@
+{
+  "format": "git-city",
+  "version": 1,
+  "repository": {
+    "name": "psf/requests"
+  },
+  "generatedAt": "2026-12-21T05:45:27.303046Z",
+  "commits": [
+    {
+      "sha": "4c800e9aea2059660b8306b0fc8f9e9a4232cb3e",
+      "short": "4c800e9",
+      "author": {
+        "id": "bd5a8d6c673b",
+        "name": "dependabot[bot]"
+      },
+      "timestamp": "2026-07-06T17:32:29Z",
+      "message": "Bump actions/setup-python from 6.2.0 to 6.3.0 in the actions group (#7561)",
+      "reset": true,
+      "changes": [
+        {
+          "path": ".coveragerc",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": ".git-blame-ignore-revs",
+          "lines": 5,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": ".github/AI_POLICY.md",
+          "lines": 81,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": ".github/CODEOWNERS",
+          "lines": 8,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": ".github/CODE_OF_CONDUCT.md",
+          "lines": 6,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": ".github/CONTRIBUTING.md",
+          "lines": 66,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": ".github/FUNDING.yml",
+          "lines": 1,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE.md",
+          "lines": 28,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/Bug_report.md",
+          "lines": 36,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/Custom.md",
+          "lines": 10,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/Feature_request.md",
+          "lines": 10,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": ".github/SECURITY.md",
+          "lines": 84,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": ".github/dependabot.yml",
+          "lines": 30,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/close-issues.yml",
+          "lines": 38,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/codeql-analysis.yml",
+          "lines": 74,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/lint.yml",
+          "lines": 24,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/lock-issues.yml",
+          "lines": 19,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/publish.yml",
+          "lines": 95,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/run-tests.yml",
+          "lines": 83,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/typecheck.yml",
+          "lines": 32,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/zizmor.yml",
+          "lines": 24,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".gitignore",
+          "lines": 37,
+          "language": "Git",
+          "binary": false
+        },
+        {
+          "path": ".pre-commit-config.yaml",
+          "lines": 21,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".readthedocs.yaml",
+          "lines": 29,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": "AUTHORS.rst",
+          "lines": 195,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "HISTORY.md",
+          "lines": 2102,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": "LICENSE",
+          "lines": 175,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "MANIFEST.in",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "Makefile",
+          "lines": 27,
+          "language": "Make",
+          "binary": false
+        },
+        {
+          "path": "NOTICE",
+          "lines": 2,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "README.md",
+          "lines": 76,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": "docs/.nojekyll",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/Makefile",
+          "lines": 216,
+          "language": "Make",
+          "binary": false
+        },
+        {
+          "path": "docs/_static/custom.css",
+          "lines": 12,
+          "language": "CSS",
+          "binary": false
+        },
+        {
+          "path": "docs/_static/requests-sidebar.png",
+          "lines": 0,
+          "language": "Other",
+          "binary": true
+        },
+        {
+          "path": "docs/_templates/sidebar.html",
+          "lines": 33,
+          "language": "HTML",
+          "binary": false
+        },
+        {
+          "path": "docs/_themes/.gitignore",
+          "lines": 3,
+          "language": "Git",
+          "binary": false
+        },
+        {
+          "path": "docs/_themes/LICENSE",
+          "lines": 45,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/_themes/flask_theme_support.py",
+          "lines": 86,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "docs/api.rst",
+          "lines": 261,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/community/faq.rst",
+          "lines": 90,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/community/out-there.rst",
+          "lines": 10,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/community/recommended.rst",
+          "lines": 62,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/community/release-process.rst",
+          "lines": 53,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/community/support.rst",
+          "lines": 31,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/community/updates.rst",
+          "lines": 18,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/community/vulnerabilities.rst",
+          "lines": 5,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/conf.py",
+          "lines": 385,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "docs/dev/authors.rst",
+          "lines": 4,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/dev/contributing.rst",
+          "lines": 165,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/index.rst",
+          "lines": 144,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/make.bat",
+          "lines": 263,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/requirements.txt",
+          "lines": 3,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/user/advanced.rst",
+          "lines": 1137,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/user/authentication.rst",
+          "lines": 155,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/user/install.rst",
+          "lines": 36,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "docs/user/quickstart.rst",
+          "lines": 573,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "ext/LICENSE",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "ext/kr.png",
+          "lines": 0,
+          "language": "Other",
+          "binary": true
+        },
+        {
+          "path": "ext/psf.png",
+          "lines": 0,
+          "language": "Other",
+          "binary": true
+        },
+        {
+          "path": "ext/requests-logo-compressed.png",
+          "lines": 0,
+          "language": "Other",
+          "binary": true
+        },
+        {
+          "path": "ext/requests-logo.ai",
+          "lines": 0,
+          "language": "Other",
+          "binary": true
+        },
+        {
+          "path": "ext/requests-logo.png",
+          "lines": 0,
+          "language": "Other",
+          "binary": true
+        },
+        {
+          "path": "ext/requests-logo.svg",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "pyproject.toml",
+          "lines": 125,
+          "language": "TOML",
+          "binary": false
+        },
+        {
+          "path": "requirements-dev.txt",
+          "lines": 7,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "setup.py",
+          "lines": 9,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/__init__.py",
+          "lines": 219,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/__version__.py",
+          "lines": 14,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/_internal_utils.py",
+          "lines": 51,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/_types.py",
+          "lines": 188,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/adapters.py",
+          "lines": 748,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/api.py",
+          "lines": 180,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/auth.py",
+          "lines": 354,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/certs.py",
+          "lines": 18,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/compat.py",
+          "lines": 115,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/cookies.py",
+          "lines": 625,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/exceptions.py",
+          "lines": 162,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/help.py",
+          "lines": 132,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/hooks.py",
+          "lines": 48,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/models.py",
+          "lines": 1184,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/packages.py",
+          "lines": 23,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/py.typed",
+          "lines": 0,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "src/requests/sessions.py",
+          "lines": 920,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/status_codes.py",
+          "lines": 128,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/structures.py",
+          "lines": 130,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "src/requests/utils.py",
+          "lines": 1155,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "tests/__init__.py",
+          "lines": 14,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/README.md",
+          "lines": 10,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/expired/Makefile",
+          "lines": 13,
+          "language": "Make",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/expired/README.md",
+          "lines": 11,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/expired/ca/Makefile",
+          "lines": 13,
+          "language": "Make",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/expired/ca/ca-private.key",
+          "lines": 28,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/expired/ca/ca.cnf",
+          "lines": 17,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/expired/ca/ca.crt",
+          "lines": 22,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/expired/ca/ca.srl",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/expired/server/Makefile",
+          "lines": 16,
+          "language": "Make",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/expired/server/cert.cnf",
+          "lines": 24,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/expired/server/server.csr",
+          "lines": 19,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/expired/server/server.key",
+          "lines": 28,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/expired/server/server.pem",
+          "lines": 44,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/mtls/Makefile",
+          "lines": 7,
+          "language": "Make",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/mtls/README.md",
+          "lines": 4,
+          "language": "Markdown",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/mtls/client/Makefile",
+          "lines": 16,
+          "language": "Make",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/mtls/client/ca",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/mtls/client/cert.cnf",
+          "lines": 26,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/mtls/client/client.csr",
+          "lines": 24,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/mtls/client/client.key",
+          "lines": 28,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/mtls/client/client.pem",
+          "lines": 44,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/valid/ca",
+          "lines": 1,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/valid/server/Makefile",
+          "lines": 16,
+          "language": "Make",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/valid/server/cert.cnf",
+          "lines": 31,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/valid/server/server.csr",
+          "lines": 19,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/valid/server/server.key",
+          "lines": 28,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/certs/valid/server/server.pem",
+          "lines": 46,
+          "language": "Other",
+          "binary": false
+        },
+        {
+          "path": "tests/compat.py",
+          "lines": 23,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "tests/conftest.py",
+          "lines": 67,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "tests/test_adapters.py",
+          "lines": 8,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "tests/test_help.py",
+          "lines": 27,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "tests/test_hooks.py",
+          "lines": 22,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "tests/test_lowlevel.py",
+          "lines": 428,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "tests/test_packages.py",
+          "lines": 13,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "tests/test_requests.py",
+          "lines": 3094,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "tests/test_structures.py",
+          "lines": 91,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "tests/test_testserver.py",
+          "lines": 165,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "tests/test_utils.py",
+          "lines": 1013,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "tests/testserver/__init__.py",
+          "lines": 0,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "tests/testserver/server.py",
+          "lines": 176,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "tests/utils.py",
+          "lines": 17,
+          "language": "Python",
+          "binary": false
+        },
+        {
+          "path": "tox.ini",
+          "lines": 18,
+          "language": "Other",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "d38495c90653496c3c81f31e8f9bef162b400b44",
+      "short": "d38495c",
+      "author": {
+        "id": "8ddf58574386",
+        "name": "Yamac"
+      },
+      "timestamp": "2026-07-09T15:10:39Z",
+      "message": "Fix link to AI Policy in CONTRIBUTING.md (#7576)",
+      "changes": [
+        {
+          "path": ".github/CONTRIBUTING.md",
+          "lines": 66,
+          "language": "Markdown",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "f361ead047be5cb873174218582f7d8b9fcd9f49",
+      "short": "f361ead",
+      "author": {
+        "id": "bd5a8d6c673b",
+        "name": "dependabot[bot]"
+      },
+      "timestamp": "2026-07-09T15:12:40Z",
+      "message": "Bump https://github.com/astral-sh/ruff-pre-commit (#7562)",
+      "changes": [
+        {
+          "path": ".pre-commit-config.yaml",
+          "lines": 21,
+          "language": "YAML",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "b17c61b618b1824f1f5d9edcacaf16801343a295",
+      "short": "b17c61b",
+      "author": {
+        "id": "bd5a8d6c673b",
+        "name": "dependabot[bot]"
+      },
+      "timestamp": "2026-07-20T17:55:26Z",
+      "message": "Bump https://github.com/astral-sh/ruff-pre-commit (#7590)",
+      "changes": [
+        {
+          "path": ".pre-commit-config.yaml",
+          "lines": 21,
+          "language": "YAML",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "69f84847045bef7a849cc994a26fe7ba8a169e95",
+      "short": "69f8484",
+      "author": {
+        "id": "bd5a8d6c673b",
+        "name": "dependabot[bot]"
+      },
+      "timestamp": "2026-07-20T18:41:16Z",
+      "message": "Bump the actions group with 3 updates (#7591)",
+      "changes": [
+        {
+          "path": ".github/workflows/codeql-analysis.yml",
+          "lines": 74,
+          "language": "YAML",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "ded32878c0090f6b7b32a008176df6cecf36481f",
+      "short": "ded3287",
+      "author": {
+        "id": "bd5a8d6c673b",
+        "name": "dependabot[bot]"
+      },
+      "timestamp": "2026-07-27T17:18:18Z",
+      "message": "Bump https://github.com/astral-sh/ruff-pre-commit (#7597)",
+      "changes": [
+        {
+          "path": ".pre-commit-config.yaml",
+          "lines": 21,
+          "language": "YAML",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "414f0513c33883adf6f2b46901d4f0b38a455851",
+      "short": "414f051",
+      "author": {
+        "id": "bd5a8d6c673b",
+        "name": "dependabot[bot]"
+      },
+      "timestamp": "2026-07-27T17:25:09Z",
+      "message": "Bump the actions group with 2 updates (#7596)",
+      "changes": [
+        {
+          "path": ".github/workflows/lint.yml",
+          "lines": 24,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/publish.yml",
+          "lines": 95,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/run-tests.yml",
+          "lines": 83,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/typecheck.yml",
+          "lines": 32,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/zizmor.yml",
+          "lines": 24,
+          "language": "YAML",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+      "short": "1f6589e",
+      "author": {
+        "id": "bd5a8d6c673b",
+        "name": "dependabot[bot]"
+      },
+      "timestamp": "2026-08-03T17:52:44Z",
+      "message": "Bump https://github.com/astral-sh/ruff-pre-commit (#7598)",
+      "changes": [
+        {
+          "path": ".pre-commit-config.yaml",
+          "lines": 21,
+          "language": "YAML",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "8068356288978c4f54661ae6f95afe0e0831885e",
+      "short": "8068356",
+      "author": {
+        "id": "bd5a8d6c673b",
+        "name": "dependabot[bot]"
+      },
+      "timestamp": "2026-08-11T16:14:26Z",
+      "message": "Bump https://github.com/astral-sh/ruff-pre-commit (#7603)",
+      "changes": [
+        {
+          "path": ".pre-commit-config.yaml",
+          "lines": 21,
+          "language": "YAML",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "8f8b212de8c2129d7954c6cd373762880375620a",
+      "short": "8f8b212",
+      "author": {
+        "id": "bd5a8d6c673b",
+        "name": "dependabot[bot]"
+      },
+      "timestamp": "2026-08-17T19:03:13Z",
+      "message": "Bump https://github.com/astral-sh/ruff-pre-commit (#7606)",
+      "changes": [
+        {
+          "path": ".pre-commit-config.yaml",
+          "lines": 21,
+          "language": "YAML",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "6af0b94158bbe10c45e754e85f9701f401e6aa9c",
+      "short": "6af0b94",
+      "author": {
+        "id": "bd5a8d6c673b",
+        "name": "dependabot[bot]"
+      },
+      "timestamp": "2026-08-24T17:33:15Z",
+      "message": "Bump https://github.com/astral-sh/ruff-pre-commit (#7608)",
+      "changes": [
+        {
+          "path": ".pre-commit-config.yaml",
+          "lines": 21,
+          "language": "YAML",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "5460f467b02e49471c0fd6cfc9ca0adab6351f98",
+      "short": "5460f46",
+      "author": {
+        "id": "f8e5d48c7c9d",
+        "name": "Nate Prewitt"
+      },
+      "timestamp": "2026-08-25T00:45:57Z",
+      "message": "Update lock-issues.yml to latest dependencies (#7609)",
+      "changes": [
+        {
+          "path": ".github/workflows/lock-issues.yml",
+          "lines": 19,
+          "language": "YAML",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "dae7ef63b4df6eded86637f251fc4e3a06c3b479",
+      "short": "dae7ef6",
+      "author": {
+        "id": "bd5a8d6c673b",
+        "name": "dependabot[bot]"
+      },
+      "timestamp": "2026-09-02T18:15:52Z",
+      "message": "Bump https://github.com/astral-sh/ruff-pre-commit (#7616)",
+      "changes": [
+        {
+          "path": ".pre-commit-config.yaml",
+          "lines": 21,
+          "language": "YAML",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "611c6162cbc4ac2020a2f91c7cfa4f3abf9bbb60",
+      "short": "611c616",
+      "author": {
+        "id": "bd5a8d6c673b",
+        "name": "dependabot[bot]"
+      },
+      "timestamp": "2026-09-21T20:22:33Z",
+      "message": "Bump the actions group with 3 updates (#7628)",
+      "changes": [
+        {
+          "path": ".github/workflows/codeql-analysis.yml",
+          "lines": 74,
+          "language": "YAML",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "3c7baaa05ab4aa49cc819ce3a819d260de19c157",
+      "short": "3c7baaa",
+      "author": {
+        "id": "bd5a8d6c673b",
+        "name": "dependabot[bot]"
+      },
+      "timestamp": "2026-10-26T17:14:41Z",
+      "message": "Bump the actions group with 4 updates (#7636)",
+      "changes": [
+        {
+          "path": ".github/workflows/codeql-analysis.yml",
+          "lines": 74,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/zizmor.yml",
+          "lines": 24,
+          "language": "YAML",
+          "binary": false
+        }
+      ]
+    },
+    {
+      "sha": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+      "short": "76dfda3",
+      "author": {
+        "id": "bd5a8d6c673b",
+        "name": "dependabot[bot]"
+      },
+      "timestamp": "2026-12-03T22:56:05Z",
+      "message": "Bump the actions group with 2 updates (#7640)",
+      "changes": [
+        {
+          "path": ".github/workflows/lint.yml",
+          "lines": 24,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/publish.yml",
+          "lines": 95,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/run-tests.yml",
+          "lines": 83,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/typecheck.yml",
+          "lines": 32,
+          "language": "YAML",
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/zizmor.yml",
+          "lines": 24,
+          "language": "YAML",
+          "binary": false
+        }
+      ]
+    }
+  ]
+}

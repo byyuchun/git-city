@@ -59,7 +59,7 @@ const pointer = new THREE.Vector2();
 const buildingMeshes = [];
 const contributorLights = [];
 const contributorColors = ["#79f0ca", "#a9a0ff", "#ffae75", "#71ceff", "#f28fb4", "#d7ee7e", "#ffa4e1", "#9bcd91"];
-const state = { dataset: null, districts: null, index: 0, timer: null, hovered: null, toastTimer: null, needsFit: true };
+const state = { dataset: null, districts: null, index: 0, timer: null, hovered: null, toastTimer: null, needsFit: true, catalog: null, activeDemoId: null };
 
 function disposeGroup(group) {
   group.traverse((object) => {
@@ -369,9 +369,57 @@ function setDataset(dataset, message = "City loaded. Drag to orbit the blocks.")
   state.index = 0;
   state.districts = districtMap(state.dataset);
   state.needsFit = true;
+  state.activeDemoId = null;
   updateUI();
+  renderDemoOptions();
   renderCity(false);
   showToast(message);
+}
+
+function renderDemoOptions() {
+  if (!state.catalog) return;
+  const container = $("#demoOptions");
+  container.replaceChildren();
+  for (const [index, demo] of state.catalog.demos.entries()) {
+    const option = document.createElement("button");
+    option.type = "button";
+    option.className = `demo-option${state.activeDemoId === demo.id ? " is-selected" : ""}`;
+    option.setAttribute("aria-pressed", String(state.activeDemoId === demo.id));
+    option.style.setProperty("--demo-color", contributorColors[index % contributorColors.length]);
+    const mark = document.createElement("span");
+    mark.className = "demo-option-mark";
+    mark.textContent = demo.repository.slice(0, 1).toUpperCase();
+    const copy = document.createElement("span");
+    copy.className = "demo-option-copy";
+    const name = document.createElement("strong");
+    name.textContent = demo.repository;
+    const description = document.createElement("span");
+    description.textContent = demo.description;
+    copy.append(name, description);
+    const arrow = document.createElement("span");
+    arrow.className = "demo-option-arrow";
+    arrow.textContent = "→";
+    option.append(mark, copy, arrow);
+    option.addEventListener("click", () => loadDemo(demo));
+    container.append(option);
+  }
+}
+
+async function loadDemo(demo, notify = true) {
+  try {
+    const response = await fetch(`./data/${demo.file}`);
+    if (!response.ok) throw new Error(`Could not load ${demo.repository} (${response.status}).`);
+    const dataset = await response.json();
+    setDataset(dataset, `Loaded ${demo.repository}.`);
+    state.activeDemoId = demo.id;
+    $("#sourceLabel").textContent = "PUBLIC DEMO";
+    $("#demoMenu").hidden = true;
+    $("#demoButton").setAttribute("aria-expanded", "false");
+    renderDemoOptions();
+  } catch (error) {
+    if (notify) showToast(error.message || "Could not load this demo.");
+    else throw error;
+  }
 }
 
 function stopPlayback() {
@@ -416,11 +464,29 @@ $("#timeline").addEventListener("input", (event) => {
 $("#playButton").addEventListener("click", togglePlayback);
 $("#nextButton").addEventListener("click", () => { stopPlayback(); advance(); });
 $("#uploadButton").addEventListener("click", () => $("#fileInput").click());
+$("#demoButton").addEventListener("click", () => {
+  const menu = $("#demoMenu");
+  menu.hidden = !menu.hidden;
+  $("#demoButton").setAttribute("aria-expanded", String(!menu.hidden));
+});
+document.addEventListener("pointerdown", (event) => {
+  if (event.target.closest("#demoMenu, #demoButton")) return;
+  $("#demoMenu").hidden = true;
+  $("#demoButton").setAttribute("aria-expanded", "false");
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape") return;
+  $("#demoMenu").hidden = true;
+  $("#demoButton").setAttribute("aria-expanded", "false");
+});
 $("#fileInput").addEventListener("change", async (event) => {
   const file = event.currentTarget.files?.[0];
   if (!file) return;
   try {
     setDataset(JSON.parse(await file.text()), `Opened ${file.name}`);
+    $("#sourceLabel").textContent = "YOUR EXPORT";
+    $("#demoMenu").hidden = true;
+    $("#demoButton").setAttribute("aria-expanded", "false");
   } catch (error) {
     showToast(error.message || "Could not read that export.");
   } finally {
@@ -501,11 +567,25 @@ window.addEventListener("resize", resize);
 resize();
 
 try {
-  const response = await fetch("./data/demo.json");
-  if (!response.ok) throw new Error(`Sample city could not be loaded (${response.status}).`);
-  setDataset(await response.json(), "Sample city ready. Drag to orbit the blocks.");
+  const catalogResponse = await fetch("./data/catalog.json");
+  if (!catalogResponse.ok) throw new Error(`Demo list could not be loaded (${catalogResponse.status}).`);
+  state.catalog = await catalogResponse.json();
+  if (state.catalog.format !== "git-city-catalog" || !Array.isArray(state.catalog.demos)) throw new Error("The bundled demo list is not valid.");
+  renderDemoOptions();
+  const initialDemo = state.catalog.demos.find((demo) => demo.id === state.catalog.default);
+  if (!initialDemo) throw new Error("The default public demo is missing from the catalog.");
+  await loadDemo(initialDemo, false);
   animate();
 } catch (error) {
-  $("#sceneError").textContent = `${error.message || "The 3D scene could not be started."} Check your connection and reload.`;
-  $("#sceneError").hidden = false;
+  try {
+    const fallback = await fetch("./data/demo.json");
+    if (!fallback.ok) throw error;
+    state.catalog = null;
+    setDataset(await fallback.json(), "Sample city ready. Demo list could not be loaded.");
+    $("#sourceLabel").textContent = "SAMPLE DATA";
+    animate();
+  } catch {
+    $("#sceneError").textContent = `${error.message || "The 3D scene could not be started."} Check your connection and reload.`;
+    $("#sceneError").hidden = false;
+  }
 }
