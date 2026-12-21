@@ -4,6 +4,8 @@
 
 ![git-city preview: a dark dashboard framing a colorful 3D repository city and commit timeline](assets/git-city-preview.svg)
 
+**[Explore the live city →](https://byyuchun.github.io/git-city/)**
+
 ## Try it in under a minute
 
 ```bash
@@ -34,6 +36,8 @@ In the viewer, choose **Open export** and select `my-city.json`. The export foll
 - Hover over a building to inspect its path, line count, and language.
 
 The viewer runs locally from static files and accepts a generated export through the file picker. It includes compact snapshots of Requests, GitHub's gitignore templates, and Awesome, plus a small illustrative city. Each public snapshot contains the latest 16 first-parent commits from its source repository.
+
+See [the export format](docs/export-format.md) for the version 1 data contract and privacy details.
 
 ## Development
 
