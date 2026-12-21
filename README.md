@@ -12,7 +12,7 @@ cd git-city
 python3 -m http.server 8000 --directory web
 ```
 
-Open [http://localhost:8000](http://localhost:8000). The sample city is ready to explore; drag to orbit, scroll to zoom, or press play to replay its history. The viewer is static and needs no build step. It loads Three.js from jsDelivr.
+Open [http://localhost:8000](http://localhost:8000). A real history of [psf/requests](https://github.com/psf/requests) is ready to explore; use **switch** to browse other public demos, drag to orbit, scroll to zoom, or press play to replay its history. The viewer is static and needs no build step. It loads Three.js from jsDelivr.
 
 ## Build a city from your repository
 
@@ -33,7 +33,7 @@ In the viewer, choose **Open export** and select `my-city.json`. The export foll
 - Contributor lights orbit the files each person last touched in the selected history.
 - Hover over a building to inspect its path, line count, and language.
 
-The viewer runs locally from static files and accepts a generated export through the file picker. The included sample is a small illustrative history; public repository demo cities and the hosted Pages viewer are planned in the next milestone.
+The viewer runs locally from static files and accepts a generated export through the file picker. It includes compact snapshots of Requests, GitHub's gitignore templates, and Awesome, plus a small illustrative city. Each public snapshot contains the latest 16 first-parent commits from its source repository.
 
 ## Development
 

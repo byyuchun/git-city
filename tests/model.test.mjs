@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import {
   buildingHeight,
   cityStats,
@@ -57,4 +58,16 @@ test("height grows with line count and stays within the visual cap", () => {
 test("rejects incompatible and empty exports", () => {
   assert.throws(() => validateDataset({ format: "else", version: 1, commits: [] }), /supported git-city/);
   assert.throws(() => validateDataset({ format: "git-city", version: 1, commits: [] }), /at least one commit/);
+});
+
+test("every bundled demo matches the viewer's dataset contract", () => {
+  const catalog = JSON.parse(readFileSync(new URL("../web/data/catalog.json", import.meta.url), "utf8"));
+  assert.equal(catalog.default, "requests");
+  assert.equal(catalog.demos.length, 4);
+  for (const demo of catalog.demos) {
+    const bundled = JSON.parse(readFileSync(new URL(`../web/data/${demo.file}`, import.meta.url), "utf8"));
+    assert.doesNotThrow(() => validateDataset(bundled), demo.repository);
+    assert.equal(bundled.repository.name, demo.repository);
+    assert.ok(bundled.commits.length >= 1);
+  }
 });
