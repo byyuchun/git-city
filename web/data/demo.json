@@ -1,0 +1,85 @@
+{
+  "format": "git-city",
+  "version": 1,
+  "repository": { "name": "git-city / sample skyline" },
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "commits": [
+    {
+      "sha": "f3d91e4c7ca9",
+      "short": "f3d91e4",
+      "author": { "id": "ada", "name": "Ada" },
+      "timestamp": "2026-09-12T08:30:00Z",
+      "message": "lay the first streets",
+      "reset": true,
+      "changes": [
+        { "path": "README.md", "lines": 28, "language": "Markdown", "binary": false },
+        { "path": "src/app.py", "lines": 84, "language": "Python", "binary": false },
+        { "path": "src/city.py", "lines": 126, "language": "Python", "binary": false },
+        { "path": "web/index.html", "lines": 64, "language": "HTML", "binary": false },
+        { "path": "web/theme.css", "lines": 92, "language": "CSS", "binary": false },
+        { "path": "tests/test_city.py", "lines": 68, "language": "Python", "binary": false }
+      ]
+    },
+    {
+      "sha": "55b00d51b30d",
+      "short": "55b00d5",
+      "author": { "id": "ada", "name": "Ada" },
+      "timestamp": "2026-09-13T14:12:00Z",
+      "message": "add a tiny skyline",
+      "changes": [
+        { "path": "src/city.py", "lines": 218, "language": "Python", "binary": false },
+        { "path": "web/theme.css", "lines": 128, "language": "CSS", "binary": false },
+        { "path": "assets/skyline.svg", "lines": 38, "language": "Other", "binary": false }
+      ]
+    },
+    {
+      "sha": "e793414b792f",
+      "short": "e793414",
+      "author": { "id": "lin", "name": "Lin" },
+      "timestamp": "2026-09-16T09:44:00Z",
+      "message": "teach the timeline to rewind",
+      "changes": [
+        { "path": "src/timeline.js", "lines": 152, "language": "JavaScript", "binary": false },
+        { "path": "web/index.html", "lines": 102, "language": "HTML", "binary": false },
+        { "path": "tests/test_timeline.js", "lines": 71, "language": "JavaScript", "binary": false }
+      ]
+    },
+    {
+      "sha": "5ab2719b8a10",
+      "short": "5ab2719",
+      "author": { "id": "ada", "name": "Ada" },
+      "timestamp": "2026-09-20T17:06:00Z",
+      "message": "split rendering from the data model",
+      "changes": [
+        { "path": "src/model.py", "lines": 176, "language": "Python", "binary": false },
+        { "path": "src/city.py", "lines": 146, "language": "Python", "binary": false },
+        { "path": "tests/test_city.py", "lines": 112, "language": "Python", "binary": false }
+      ]
+    },
+    {
+      "sha": "cb387445f97a",
+      "short": "cb38744",
+      "author": { "id": "lin", "name": "Lin" },
+      "timestamp": "2026-09-24T10:18:00Z",
+      "message": "give contributors a little light",
+      "changes": [
+        { "path": "src/lights.js", "lines": 112, "language": "JavaScript", "binary": false },
+        { "path": "web/theme.css", "lines": 154, "language": "CSS", "binary": false },
+        { "path": "docs/controls.md", "lines": 46, "language": "Markdown", "binary": false }
+      ]
+    },
+    {
+      "sha": "a2918d70b2ae",
+      "short": "a2918d7",
+      "author": { "id": "ada", "name": "Ada" },
+      "timestamp": "2026-10-02T11:22:00Z",
+      "message": "make the blocks feel alive",
+      "changes": [
+        { "path": "src/city.py", "lines": 247, "language": "Python", "binary": false },
+        { "path": "src/lights.js", "lines": 166, "language": "JavaScript", "binary": false },
+        { "path": "web/theme.css", "lines": 193, "language": "CSS", "binary": false },
+        { "path": "tests/test_city.py", "lines": 143, "language": "Python", "binary": false }
+      ]
+    }
+  ]
+}

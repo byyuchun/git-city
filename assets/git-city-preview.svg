@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">git-city preview</title>
+  <desc id="desc">A dark repository dashboard with an isometric city made of colorful file buildings and a commit timeline.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#0d1a23"/><stop offset="1" stop-color="#071018"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#183a3c" stop-opacity=".85"/><stop offset="1" stop-color="#0b151e" stop-opacity="0"/></radialGradient>
+    <linearGradient id="wallA" x2="1" y2="1"><stop stop-color="#4c887c"/><stop offset="1" stop-color="#263c46"/></linearGradient>
+    <linearGradient id="wallB" x2="1" y2="1"><stop stop-color="#426c7b"/><stop offset="1" stop-color="#213844"/></linearGradient>
+    <linearGradient id="wallC" x2="1" y2="1"><stop stop-color="#92755a"/><stop offset="1" stop-color="#443b3a"/></linearGradient>
+    <linearGradient id="wallD" x2="1" y2="1"><stop stop-color="#695d9a"/><stop offset="1" stop-color="#353348"/></linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+    <g id="building">
+      <path d="M0 0 22-12 46 0 23 13Z" fill="#84c9b5"/>
+      <path d="M0 0 23 13v43L0 42Z" fill="url(#wallA)"/>
+      <path d="M23 13 46 0v43L23 56Z" fill="#1d343d"/>
+      <path d="m6 9 5 3v6l-5-3zm0 12 5 3v6l-5-3zm11-5 5 3v6l-5-3zm0 12 5 3v6l-5-3z" fill="#9ae5cb" opacity=".82"/>
+      <path d="m29 18 5-3v6l-5 3zm0 13 5-3v6l-5 3zm9-18 4-2v6l-4 2zm0 13 4-2v6l-4 2z" fill="#8ad7c1" opacity=".58"/>
+    </g>
+    <g id="highbuilding">
+      <path d="M0 0 22-12 46 0 23 13Z" fill="#8cb7f0"/>
+      <path d="M0 0 23 13v86L0 86Z" fill="url(#wallB)"/>
+      <path d="M23 13 46 0v86L23 99Z" fill="#223746"/>
+      <path d="m6 9 5 3v6l-5-3zm0 12 5 3v6l-5-3zm0 12 5 3v6l-5-3zm11-17 5 3v6l-5-3zm0 12 5 3v6l-5-3zm0 12 5 3v6l-5-3z" fill="#b1d8ff" opacity=".85"/>
+      <path d="m29 18 5-3v6l-5 3zm0 12 5-3v6l-5 3zm0 12 5-3v6l-5 3zm9-29 4-2v6l-4 2zm0 12 4-2v6l-4 2zm0 12 4-2v6l-4 2z" fill="#7fc7f1" opacity=".68"/>
+    </g>
+    <g id="amberbuilding">
+      <path d="M0 0 22-12 46 0 23 13Z" fill="#e5bd7e"/>
+      <path d="M0 0 23 13v67L0 54Z" fill="url(#wallC)"/>
+      <path d="M23 13 46 0v67L23 80Z" fill="#39363a"/>
+      <path d="m7 9 5 3v6l-5-3zm0 12 5 3v6l-5-3zm11-5 5 3v6l-5-3zm0 12 5 3v6l-5-3z" fill="#f3d4a1" opacity=".85"/>
+      <path d="m29 18 5-3v6l-5 3zm0 13 5-3v6l-5 3zm9-18 4-2v6l-4 2z" fill="#f3c985" opacity=".65"/>
+    </g>
+    <g id="purplebuilding">
+      <path d="M0 0 22-12 46 0 23 13Z" fill="#c0a4f2"/>
+      <path d="M0 0 23 13v53L0 41Z" fill="url(#wallD)"/>
+      <path d="M23 13 46 0v53L23 66Z" fill="#2b2d42"/>
+      <path d="m6 9 5 3v6l-5-3zm0 12 5 3v6l-5-3zm11-5 5 3v6l-5-3zm0 12 5 3v6l-5-3z" fill="#ddc7ff" opacity=".82"/>
+      <path d="m29 18 5-3v6l-5 3zm0 13 5-3v6l-5 3zm9-18 4-2v6l-4 2z" fill="#cbb3ff" opacity=".65"/>
+    </g>
+  </defs>
+  <rect width="1200" height="690" rx="14" fill="url(#bg)"/>
+  <path d="M14 1h1172a13 13 0 0 1 13 13v47H1V14A13 13 0 0 1 14 1Z" fill="#09131b"/>
+  <path d="M1 61h1198" stroke="#21303b"/>
+  <rect x="24" y="16" width="27" height="27" rx="8" fill="#122521" stroke="#285e54"/>
+  <path d="M30 37h5V27h-5zm8 0h5V21h-5z" fill="#64e6c6"/>
+  <text x="60" y="36" fill="#e9f5f2" font-family="Arial,sans-serif" font-size="19" font-weight="700">git</text><text x="88" y="36" fill="#64e6c6" font-family="Arial,sans-serif" font-size="19" font-weight="700">city</text>
+  <circle cx="512" cy="31" r="3" fill="#64e6c6"/><text x="525" y="35" fill="#6c8290" font-family="monospace" font-size="10" letter-spacing="1.4">HISTORY, BUILT IN 3D</text>
+  <rect x="1078" y="14" width="99" height="33" rx="6" fill="#111f29" stroke="#273b43"/><path d="M1094 31v-8m0 0-3 3m3-3 3 3m-7 8v4h8v-4" fill="none" stroke="#74cdb9" stroke-width="1.4"/><text x="1103" y="34" fill="#b8c9ce" font-family="Arial,sans-serif" font-size="11">Open export</text>
+  <rect x="0" y="62" width="292" height="628" fill="#0a131c"/><path d="M291 62v628" stroke="#1b2a34"/>
+  <rect x="20" y="82" width="38" height="38" rx="9" fill="#122624" stroke="#24534b"/><text x="31" y="108" fill="#77dec4" font-family="monospace" font-size="18">⌘</text>
+  <text x="69" y="92" fill="#667b89" font-family="monospace" font-size="8" letter-spacing=".8">EXPLORING REPOSITORY</text><text x="69" y="109" fill="#e3eeee" font-family="Arial,sans-serif" font-size="14" font-weight="600">sample skyline</text><text x="69" y="122" fill="#6d8090" font-family="monospace" font-size="9">first-parent history</text>
+  <path d="M16 136h260" stroke="#1b2a34"/>
+  <rect x="18" y="150" width="122" height="78" rx="6" fill="#101a24" stroke="#172630"/><rect x="150" y="150" width="122" height="78" rx="6" fill="#101a24" stroke="#172630"/>
+  <text x="30" y="169" fill="#667b89" font-family="monospace" font-size="9" letter-spacing=".8">BUILDINGS</text><text x="30" y="200" fill="#dfe9e9" font-family="Arial,sans-serif" font-size="24">12</text><text x="30" y="216" fill="#687b88" font-family="Arial,sans-serif" font-size="9">tracked files</text>
+  <text x="162" y="169" fill="#667b89" font-family="monospace" font-size="9" letter-spacing=".8">LINES</text><text x="162" y="200" fill="#dfe9e9" font-family="Arial,sans-serif" font-size="24">1,238</text><text x="162" y="216" fill="#687b88" font-family="Arial,sans-serif" font-size="9">in this snapshot</text>
+  <path d="M16 245h260" stroke="#1b2a34"/><text x="19" y="266" fill="#c4d2d6" font-family="Arial,sans-serif" font-size="11" font-weight="600">Contributors</text><text x="257" y="266" fill="#647b87" font-family="monospace" font-size="10">02</text>
+  <circle cx="24" cy="286" r="3.5" fill="#79f0ca"/><circle cx="24" cy="308" r="3.5" fill="#a9a0ff"/><text x="34" y="289" fill="#9badb5" font-family="Arial,sans-serif" font-size="10">Ada</text><text x="34" y="311" fill="#9badb5" font-family="Arial,sans-serif" font-size="10">Lin</text><text x="229" y="289" fill="#627680" font-family="monospace" font-size="8">3 commits</text><text x="229" y="311" fill="#627680" font-family="monospace" font-size="8">2 commits</text>
+  <path d="M16 330h260" stroke="#1b2a34"/><text x="19" y="351" fill="#c4d2d6" font-family="Arial,sans-serif" font-size="11" font-weight="600">On this block</text><text x="202" y="351" fill="#667b89" font-family="monospace" font-size="8" letter-spacing=".5">CURRENT COMMIT</text>
+  <circle cx="27" cy="376" r="8" fill="none" stroke="#3a766c"/><circle cx="27" cy="376" r="2" fill="#64e6c6"/><text x="44" y="375" fill="#65808b" font-family="monospace" font-size="9">OCT 02, 2026</text><text x="44" y="392" fill="#b9c8ca" font-family="Arial,sans-serif" font-size="10">make the blocks feel alive</text><text x="44" y="406" fill="#70828b" font-family="Arial,sans-serif" font-size="9">Ada</text><text x="231" y="376" fill="#7ea197" font-family="monospace" font-size="9">a2918d7</text>
+  <path d="M16 432h260" stroke="#1b2a34"/><text x="19" y="452" fill="#667b89" font-family="monospace" font-size="9" letter-spacing=".7">LANGUAGE DISTRICTS</text><text x="225" y="452" fill="#81938e" font-family="monospace" font-size="8">5 LANGUAGES</text>
+  <rect x="20" y="464" width="58" height="21" rx="4" fill="#111d26" stroke="#1a2930"/><circle cx="29" cy="474" r="3" fill="#f7c873"/><text x="37" y="478" fill="#889ba2" font-family="Arial,sans-serif" font-size="9">Python</text>
+  <rect x="84" y="464" width="77" height="21" rx="4" fill="#111d26" stroke="#1a2930"/><circle cx="93" cy="474" r="3" fill="#f0d45d"/><text x="101" y="478" fill="#889ba2" font-family="Arial,sans-serif" font-size="9">JavaScript</text>
+  <rect x="167" y="464" width="58" height="21" rx="4" fill="#111d26" stroke="#1a2930"/><circle cx="176" cy="474" r="3" fill="#c58bf2"/><text x="184" y="478" fill="#889ba2" font-family="Arial,sans-serif" font-size="9">CSS</text>
+  <path d="M18 651h258" stroke="#1b2a34"/><text x="19" y="672" fill="#617780" font-family="Arial,sans-serif" font-size="9">Made for the love of history</text><text x="266" y="672" fill="#7a9e96" font-family="Arial,sans-serif" font-size="13">↗</text>
+  <rect x="292" y="62" width="908" height="489" fill="url(#glow)"/>
+  <g opacity=".5" stroke="#1c3440" stroke-width="1"><path d="m370 444 340-196 358 207-346 195Z" fill="#0b1921"/><path d="m470 408 240-139 256 148-244 140Z" fill="none"/><path d="m570 373 140-80 151 87-143 82Z" fill="none"/><path d="m710 248v402M534 350l358 207m-183-309 346 200" fill="none"/></g>
+  <ellipse cx="757" cy="525" rx="245" ry="60" fill="#53d6b5" opacity=".12" filter="url(#shadow)"/>
+  <g transform="translate(566 354)"><use href="#building"/><use href="#highbuilding" transform="translate(65 -26)"/><use href="#amberbuilding" transform="translate(132 -61)"/><use href="#purplebuilding" transform="translate(197 -27)"/><use href="#building" transform="translate(261 -64)"/><use href="#amberbuilding" transform="translate(325 -29)"/></g>
+  <g transform="translate(499 394) scale(.82)"><use href="#amberbuilding"/><use href="#building" transform="translate(65 -26)"/><use href="#highbuilding" transform="translate(132 -61)"/><use href="#building" transform="translate(197 -27)"/><use href="#purplebuilding" transform="translate(261 -64)"/><use href="#highbuilding" transform="translate(325 -29)"/></g>
+  <g transform="translate(655 454) scale(.72)"><use href="#purplebuilding"/><use href="#amberbuilding" transform="translate(65 -26)"/><use href="#building" transform="translate(132 -61)"/><use href="#highbuilding" transform="translate(197 -27)"/><use href="#building" transform="translate(261 -64)"/></g>
+  <path d="M685 274h104" stroke="#6be4c2" stroke-opacity=".38"/><circle cx="686" cy="274" r="4" fill="#8affd5"/><circle cx="686" cy="274" r="10" fill="#67edc2" opacity=".12"/><circle cx="940" cy="355" r="4" fill="#c2a4ff"/><circle cx="940" cy="355" r="10" fill="#c2a4ff" opacity=".1"/>
+  <rect x="316" y="82" width="94" height="26" rx="4" fill="#0d1a22" fill-opacity=".92" stroke="#2a4849"/><circle cx="329" cy="95" r="3" fill="#70d8bd"/><text x="338" y="99" fill="#92afa9" font-family="monospace" font-size="9" letter-spacing=".5">CITY VIEW</text><text x="1016" y="98" fill="#5f7683" font-family="monospace" font-size="8" letter-spacing=".7">DRAG TO ORBIT · SCROLL TO ZOOM</text>
+  <text x="317" y="526" fill="#4f6671" font-family="monospace" font-size="8">40° 43′ 55.3″ N</text><text x="412" y="526" fill="#4f6671" font-family="monospace" font-size="8">74° 00′ 21.9″ W</text>
+  <rect x="292" y="551" width="908" height="139" fill="#09121a"/><path d="M292 551h908" stroke="#1b2a34"/><text x="318" y="580" fill="#77cdb9" font-family="Arial,sans-serif" font-size="15">◷</text><text x="340" y="578" fill="#a6b8bc" font-family="monospace" font-size="9" letter-spacing="1.1">TIME MACHINE</text><rect x="430" y="565" width="69" height="18" rx="3" fill="#122421"/><text x="441" y="577" fill="#78948e" font-family="monospace" font-size="8">6 COMMITS</text><text x="1011" y="577" fill="#adc0bd" font-family="monospace" font-size="10">OCT 02, 2026</text><text x="1123" y="577" fill="#405761" font-family="monospace" font-size="10">/</text><text x="1137" y="577" fill="#adc0bd" font-family="monospace" font-size="10">OCT 02, 2026</text>
+  <rect x="316" y="599" width="33" height="33" rx="5" fill="#12232a" stroke="#24433f"/><path d="m329 608 10 8-10 8Z" fill="#84b8aa"/><path d="M365 615h768" stroke="#25343c" stroke-width="2"/><path d="M365 615h448" stroke="#58bda4" stroke-width="2"/><g stroke="#4b6269"><path d="M365 608v15m153-15v15m153-15v15m153-15v15m153-15v15m156-15v15"/></g><circle cx="813" cy="615" r="6" fill="#d5fff3" stroke="#6fe4c2" stroke-width="2"/><rect x="1151" y="600" width="30" height="30" rx="5" fill="#12232a" stroke="#24433f"/><text x="1160" y="621" fill="#84b8aa" font-family="Arial,sans-serif" font-size="17">→</text><text x="365" y="653" fill="#526773" font-family="monospace" font-size="8">FIRST COMMIT</text><text x="777" y="653" fill="#a1b8b3" font-family="monospace" font-size="9">04 / 06</text><text x="1093" y="653" fill="#526773" font-family="monospace" font-size="8">LATEST</text>
+</svg>
